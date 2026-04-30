@@ -1,0 +1,4 @@
+file 'title_card_audio.mp4'
+file 'gameplay_trimmed.mp4'
+file 'tech_card_audio.mp4'
+file 'closing_card_audio.mp4'

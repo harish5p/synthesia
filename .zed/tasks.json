@@ -1,0 +1,34 @@
+[
+  {
+    "label": "dev server",
+    "command": "npm run dev",
+    "use_new_terminal": true,
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "build",
+    "command": "npm run build",
+    "reveal": "always",
+    "hide": "on_success"
+  },
+  {
+    "label": "lint",
+    "command": "npm run lint",
+    "reveal": "always",
+    "hide": "on_success"
+  },
+  {
+    "label": "preview",
+    "command": "npm run preview",
+    "use_new_terminal": true,
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "type check",
+    "command": "npx tsc --noEmit",
+    "reveal": "always",
+    "hide": "on_success"
+  }
+]

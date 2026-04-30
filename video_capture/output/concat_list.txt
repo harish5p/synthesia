@@ -1,0 +1,4 @@
+file 'title_card.mp4'
+file 'gameplay_trimmed.mp4'
+file 'tech_card.mp4'
+file 'closing_card.mp4'
